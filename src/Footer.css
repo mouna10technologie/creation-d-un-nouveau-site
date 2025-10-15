@@ -1,0 +1,41 @@
+
+footer{
+margin-top: 12rem;
+  
+    background-color: pink;
+   border-style: outset;
+}
+
+
+.div_footer{
+display: flex;
+justify-content: space-between;
+
+    background-color: pink;
+    margin-bottom: 4rem;
+ 
+}
+
+.new_letters{
+    margin-top: 20px;
+}
+.div_header{
+
+    width: 250PX;
+}
+
+.div_icone{
+
+display: flex;
+
+
+}
+
+.copyrhit{
+
+display: flex;
+justify-content: space-around;
+
+
+
+}

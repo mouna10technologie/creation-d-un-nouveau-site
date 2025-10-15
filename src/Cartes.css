@@ -1,0 +1,22 @@
+.div_cartes{
+
+    margin: 1rem;
+    padding: 1rem;
+    border-style: outset;
+    width: 250px;
+    height: 350px;
+    text-align: center;
+    transition:all 2ms ease-in-out;
+    
+
+}
+
+
+.div_cartes:hover{
+    border-style: inset;
+    background-color: antiquewhite;
+}
+
+img{
+    border-radius: 20px;
+}
